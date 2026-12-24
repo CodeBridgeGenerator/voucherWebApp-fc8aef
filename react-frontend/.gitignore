@@ -10,3 +10,5 @@ package-lock.json
 
 # environments
 .env
+.env_*
+!.env_example
