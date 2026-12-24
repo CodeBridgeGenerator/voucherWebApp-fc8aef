@@ -2,7 +2,7 @@ const CryptoJS = require("crypto-js");
 const excludedServices = ["users", "authentication"];
 
 function encryptData(app, data) {
-  const SECRET_KEY = app.get("authentication").secret;
+  const SECRET_KEY = app.get("encryptionKey");
   try {
     if (!data) throw new Error("No data provided for encryption");
     const ciphertext = CryptoJS.AES.encrypt(
@@ -17,7 +17,7 @@ function encryptData(app, data) {
 }
 
 function decryptData(app, ciphertext) {
-  const SECRET_KEY = app.get("authentication").secret;
+  const SECRET_KEY = app.get("encryptionKey");
   try {
     if (!ciphertext) throw new Error("No ciphertext provided for decryption");
     const bytes = CryptoJS.AES.decrypt(ciphertext, SECRET_KEY);

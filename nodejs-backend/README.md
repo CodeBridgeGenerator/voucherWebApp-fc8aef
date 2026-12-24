@@ -19,7 +19,7 @@ Getting started
 7. VS Code Lts
 
 ### Commands to Run
-1. Set your temp password for mailServer in .env_example
+1. Set your temp password for mailServer, AUTH_SECRET and ENCRYPTION_KEY in .env_example
 
 2. Install your dependencies
 

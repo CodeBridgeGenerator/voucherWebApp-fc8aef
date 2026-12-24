@@ -23,7 +23,6 @@
     "authentication": {
         "entity": "user",
         "service": "users",
-        "secret": "6b72bed676c64d2ed3292770332751d038e4d6dd89b6fa4471ce8613332cef1c",
         "authStrategies": ["jwt", "local"],
         "jwtOptions": {
             "header": {
